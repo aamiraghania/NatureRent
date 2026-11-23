@@ -1,14 +1,32 @@
-# NatureRent – Outdoor Equipment Rental Platform
 
-NatureRent is a collaborative Project-Based Learning (PBL) project that provides a digital platform for renting outdoor equipment. The platform connects customers with rental providers through a mobile application and an administrative website.
+<div align="center">
+
+# NatureRent
+
+### Outdoor Equipment Rental Platform
+
+A Collaborative Project-Based Learning (PBL) Project for Outdoor Equipment Rental Services
+
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+
+</div>
+
+---
 
 ## About the Project
+
+**NatureRent** is a collaborative Project-Based Learning (PBL) project that provides a digital platform for renting outdoor equipment. The platform connects customers with rental providers through a mobile application and an administrative website.
 
 Outdoor activities such as camping, hiking, trekking, and mountain climbing often require specialized equipment that can be expensive to purchase. NatureRent aims to make outdoor equipment more accessible by providing a convenient online rental platform.
 
 Through NatureRent, customers can discover available equipment, check product details, make rental bookings, complete transactions, and track their orders. Rental owners can manage their equipment, inventory, and rental orders, while administrators can monitor and manage platform activities.
 
-The project consists of three main user roles:
+### User Roles
+
+The platform consists of three main user roles:
 
 - **Customer:** Searches for outdoor equipment, makes rental bookings, manages orders, and submits reviews.
 - **Rental Owner:** Manages rental shop profiles, equipment listings, orders, promotions, and transaction reports.
@@ -60,30 +78,38 @@ The project consists of three main user roles:
 
 ### Application Development
 
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+| Technology | Purpose |
+|---|---|
+| Flutter | Cross-platform mobile application development |
+| Dart | Programming language for Flutter applications |
+| PHP | Backend development for the administrative website |
 
 ### Web Development
 
-![CSS](https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+| Technology | Purpose |
+|---|---|
+| CSS | Website styling and layout |
+| JavaScript | Client-side functionality and interactivity |
 
 ### Backend & Development Tools
 
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![Google OAuth](https://img.shields.io/badge/Google_OAuth-4285F4?style=for-the-badge&logo=google&logoColor=white)
-![Laragon](https://img.shields.io/badge/Laragon-0E83CD?style=for-the-badge)
+| Technology | Purpose |
+|---|---|
+| Supabase | Backend services, database, authentication, and API |
+| Google OAuth | Google-based authentication |
+| Laragon | Local development environment |
 
 ### Design & Collaboration
 
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Draw.io](https://img.shields.io/badge/Draw.io-F08705?style=for-the-badge&logo=diagrams.net&logoColor=white)
+| Tool | Purpose |
+|---|---|
+| Figma | UI/UX design, wireframes, and prototypes |
+| GitHub | Version control and project collaboration |
+| Draw.io | System diagrams and database modeling |
 
 ## My Contribution
 
-My contributions focused on developing features across the Admin, Customer, and Rental Owner modules.
+My contributions focused on developing features across the **Admin, Customer, and Rental Owner modules**.
 
 ### 1. Admin Module
 
@@ -96,9 +122,9 @@ My contributions focused on developing features across the Admin, Customer, and 
 - Developed the User Profile page.
 - Implemented User Profile Editing.
 - Developed Terms and Privacy Policy pages.
-- Developed Account Security page.
+- Developed the Account Security page.
 - Implemented Review features.
-- Developed Rental Shop Profile page.
+- Developed the Rental Shop Profile page.
 
 ### 3. Rental Owner Module
 
@@ -108,14 +134,25 @@ My contributions focused on developing features across the Admin, Customer, and 
 
 ## Development & Testing
 
-The project development process included:
+The project development process included the following stages:
 
-1. Requirements analysis and system planning.
-2. System workflow and interface design.
-3. Mobile application development using Flutter.
-4. Admin website development using PHP.
-5. Backend and database integration using Supabase.
-6. System testing, debugging, and improvements.
+1. **Requirements Analysis**  
+   Analyzing project requirements and planning the system.
+
+2. **System Design**  
+   Designing system workflows and user interfaces.
+
+3. **Mobile Application Development**  
+   Developing customer and rental owner applications using Flutter.
+
+4. **Admin Website Development**  
+   Developing the administrative website using PHP.
+
+5. **Backend & Database Integration**  
+   Integrating application functionality with Supabase services.
+
+6. **System Testing & Improvement**  
+   Conducting testing, debugging, and improving system functionality.
 
 Testing covered the mobile application, admin website, and landing page to evaluate authentication, registration, booking, transactions, data management, navigation, and system functionality.
 
@@ -130,14 +167,3 @@ The project documentation includes:
 - Entity Relationship Diagram (ERD).
 - User Interface Designs and Mockups.
 - User Guide and Application Documentation.
-
-## Team
-
-**Project-Based Learning (PBL) – Group 5**
-
-A collaborative project developed by a team of four students.
-
-D4 Business Information Systems  
-Department of Information Technology  
-State Polytechnic of Malang  
-2026
